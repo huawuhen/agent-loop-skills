@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Loop Workflow"
+  short_description: "Goal-driven autonomous execution with verification loops"
+  default_prompt: "Use $agent-loop-workflow to complete this task through a goal, objective verification, fixes, and clear stop conditions."
